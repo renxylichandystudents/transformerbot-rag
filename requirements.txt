@@ -1,0 +1,14 @@
+# TransformerBot — Streamlit Community Cloud (pilih Python 3.12 saat deploy)
+# torch versi CPU (wheel Python 3.12) agar ringan tanpa paket CUDA ±3 GB
+torch @ https://download.pytorch.org/whl/cpu/torch-2.6.0%2Bcpu-cp312-cp312-linux_x86_64.whl
+streamlit>=1.50
+transformers==4.57.6
+sentence-transformers==5.1.2
+faiss-cpu
+langchain-text-splitters==0.3.11
+langchain-community==0.3.31
+pypdf
+docx2txt
+scikit-learn
+pandas
+altair
